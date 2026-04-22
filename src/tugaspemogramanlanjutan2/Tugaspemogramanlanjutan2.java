@@ -16,6 +16,9 @@ public class Tugaspemogramanlanjutan2 {
     public static void main(String[] args) {
         // TODO code application logic here
         String data[][] = {{"abdul", "085646668991", "kediri"}, {"kusno", "0856466668992", "trenggalek"},{"poniri", "0856466668999", "bojonegoro"}};
+        //menampilkan judul tabel
+        System.out.println("NAMA ALAMAT TELPON");
+        System.out.println("___________________________");
         
 
     }
